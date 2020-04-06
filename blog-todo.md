@@ -1,4 +1,4 @@
-* blog todo
+## Immediate 
   * add post about motivations to get into software development
   * post about self study v bootcamp
   * post about getting into programming with my eclectic background 
