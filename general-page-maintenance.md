@@ -1,5 +1,5 @@
 ## Immediate todo
-* [ ] add bitmoji favicon
+* [x] add bitmoji favicon
 * [ ] add resume to nav bar
 ## Next steps
 * [ ] upgrade theme
